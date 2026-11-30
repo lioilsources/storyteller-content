@@ -1,0 +1,1565 @@
+{
+ "schema": 4,
+ "lang": "en",
+ "min_app_version": "1.7.0",
+ "base_urls": {
+  "free": "https://github.com/lioilsources/storyteller-content/releases/download/free-v2/",
+  "paid": "https://github.com/lioilsources/storyteller-content/releases/download/"
+ },
+ "scenes": {},
+ "regions": {
+  "czsk": {
+   "name": {
+    "cs": "Česko a Slovensko",
+    "en": "Czechia and Slovakia"
+   },
+   "bundled": false,
+   "countries": [
+    "CZ",
+    "SK"
+   ],
+   "free": {
+    "version": 1,
+    "size": 8793641,
+    "sha256": "c0dc4a2f2041a04d600cd72f64db3fa474c26a50eea9bd364a0d5739b12da9fb",
+    "tales": 10,
+    "file": "region-czsk-en-free-v1.zip"
+   },
+   "parts": [
+    {
+     "n": 1,
+     "product_id": "pack_czsk_1",
+     "version": 1,
+     "size": 66245862,
+     "sha256": "5273afdc66312822cba8d3878353a7a47ea6767c62cb4b5244c94785f876ac79",
+     "tales": 50,
+     "file": "czsk-p1-en.zip"
+    },
+    {
+     "n": 2,
+     "product_id": "pack_czsk_2",
+     "version": 1,
+     "size": 62224788,
+     "sha256": "88557028369537e16cfa7f2b50a23d707132ef31d259f32e4c4b4131cef13da1",
+     "tales": 50,
+     "file": "czsk-p2-en.zip"
+    }
+   ]
+  },
+  "dach": {
+   "name": {
+    "cs": "Německy mluvící země",
+    "en": "German-speaking lands"
+   },
+   "bundled": false,
+   "countries": [
+    "AT",
+    "CH",
+    "DE"
+   ],
+   "free": {
+    "version": 1,
+    "size": 8084896,
+    "sha256": "a5e14bb8e306107cef91fe5a83cf99e2f425c47784a877b32495785ae93e6c99",
+    "tales": 10,
+    "file": "region-dach-en-free-v1.zip"
+   },
+   "parts": []
+  },
+  "brit": {
+   "name": {
+    "cs": "Britské ostrovy",
+    "en": "British Isles"
+   },
+   "bundled": false,
+   "countries": [
+    "GB",
+    "IE",
+    "IM"
+   ],
+   "free": {
+    "version": 1,
+    "size": 7811129,
+    "sha256": "32eea677ac4c717db2f79fea8de12f1e81329ea0bb44209076697c0a3e34467c",
+    "tales": 10,
+    "file": "region-brit-en-free-v1.zip"
+   },
+   "parts": []
+  },
+  "frbx": {
+   "name": {
+    "cs": "Francie a Benelux",
+    "en": "France and Benelux"
+   },
+   "bundled": false,
+   "countries": [
+    "BE",
+    "FR",
+    "NL"
+   ],
+   "free": {
+    "version": 1,
+    "size": 8570246,
+    "sha256": "ca1385f5a9d0ee29ffbf89afc16f42f87c67de7b5d4e7d9eae27555f80d64231",
+    "tales": 10,
+    "file": "region-frbx-en-free-v1.zip"
+   },
+   "parts": []
+  },
+  "iber": {
+   "name": {
+    "cs": "Iberie",
+    "en": "Iberia"
+   },
+   "bundled": false,
+   "countries": [
+    "ES",
+    "PT"
+   ],
+   "free": {
+    "version": 1,
+    "size": 7837398,
+    "sha256": "0b448e50c693fa510f7106eeecfaa536ce63f3484c728d12c932348f43172009",
+    "tales": 10,
+    "file": "region-iber-en-free-v1.zip"
+   },
+   "parts": []
+  },
+  "medi": {
+   "name": {
+    "cs": "Itálie, Řecko a Balkán",
+    "en": "Italy, Greece and the Balkans"
+   },
+   "bundled": false,
+   "countries": [
+    "AL",
+    "BG",
+    "GR",
+    "HR",
+    "IT",
+    "RO",
+    "RS",
+    "SI"
+   ],
+   "free": {
+    "version": 1,
+    "size": 7797123,
+    "sha256": "18fec1607311983feb0cb667545f064c8feacfee2af8d53220ef445c67c960b7",
+    "tales": 10,
+    "file": "region-medi-en-free-v1.zip"
+   },
+   "parts": []
+  },
+  "nord": {
+   "name": {
+    "cs": "Sever",
+    "en": "The North"
+   },
+   "bundled": false,
+   "countries": [
+    "DK",
+    "EE",
+    "FI",
+    "IS",
+    "NO",
+    "SE"
+   ],
+   "free": {
+    "version": 1,
+    "size": 8168763,
+    "sha256": "2a57afea1ea05fb1e0f54d1edf5f00a7de7b8be22ac6b4f6705a564477d85654",
+    "tales": 10,
+    "file": "region-nord-en-free-v1.zip"
+   },
+   "parts": []
+  },
+  "east": {
+   "name": {
+    "cs": "Východní Evropa a Kavkaz",
+    "en": "Eastern Europe and the Caucasus"
+   },
+   "bundled": false,
+   "countries": [
+    "AM",
+    "GE",
+    "HU",
+    "PL",
+    "RU",
+    "UA"
+   ],
+   "free": {
+    "version": 1,
+    "size": 7867953,
+    "sha256": "59ac37fad9bba31834a04ff66d5448b89eee370a4a5fa801ca948b98f4bde67e",
+    "tales": 10,
+    "file": "region-east-en-free-v1.zip"
+   },
+   "parts": []
+  },
+  "indi": {
+   "name": {
+    "cs": "Indie a jižní Asie",
+    "en": "India and South Asia"
+   },
+   "bundled": false,
+   "countries": [
+    "AF",
+    "IN",
+    "LK",
+    "PK"
+   ],
+   "free": {
+    "version": 1,
+    "size": 8017345,
+    "sha256": "01b841df84252b70f69785eb454fac145dfb3df54f8a4f0835eebe01464d4aa8",
+    "tales": 10,
+    "file": "region-indi-en-free-v1.zip"
+   },
+   "parts": []
+  },
+  "easi": {
+   "name": {
+    "cs": "Východní Asie",
+    "en": "East Asia"
+   },
+   "bundled": false,
+   "countries": [
+    "CN",
+    "JP",
+    "KR",
+    "MN"
+   ],
+   "free": {
+    "version": 1,
+    "size": 7378898,
+    "sha256": "a848528631a146ed902366c7d688bfca40bf2b0ddd520989e5563eb511ea7592",
+    "tales": 10,
+    "file": "region-easi-en-free-v1.zip"
+   },
+   "parts": []
+  },
+  "seao": {
+   "name": {
+    "cs": "Jihovýchodní Asie a Oceánie",
+    "en": "Southeast Asia and Oceania"
+   },
+   "bundled": false,
+   "countries": [
+    "AU",
+    "FJ",
+    "GU",
+    "LA",
+    "MM",
+    "MY",
+    "PH"
+   ],
+   "free": {
+    "version": 1,
+    "size": 8086413,
+    "sha256": "5d0947e3d43a1cd07f65b4bb52c2112fff2aedece157a449385933d5fbda06ef",
+    "tales": 10,
+    "file": "region-seao-en-free-v1.zip"
+   },
+   "parts": []
+  },
+  "meas": {
+   "name": {
+    "cs": "Blízký východ a Střední Asie",
+    "en": "Middle East and Central Asia"
+   },
+   "bundled": false,
+   "countries": [
+    "AE",
+    "CY",
+    "IQ",
+    "IR",
+    "KG",
+    "KZ",
+    "SA",
+    "TJ",
+    "TM",
+    "TR",
+    "YE"
+   ],
+   "free": {
+    "version": 1,
+    "size": 7650324,
+    "sha256": "2cd1e4a2b03d3b1c7be083f07d188c759f70c52577bf8635e849ec93a170a856",
+    "tales": 10,
+    "file": "region-meas-en-free-v1.zip"
+   },
+   "parts": []
+  },
+  "afri": {
+   "name": {
+    "cs": "Afrika",
+    "en": "Africa"
+   },
+   "bundled": false,
+   "countries": [
+    "CD",
+    "CG",
+    "CM",
+    "DZ",
+    "EG",
+    "GA",
+    "GH",
+    "KE",
+    "LS",
+    "MG",
+    "MZ",
+    "NA",
+    "NG",
+    "SL",
+    "TN",
+    "TZ",
+    "ZA",
+    "ZM"
+   ],
+   "free": {
+    "version": 1,
+    "size": 8293117,
+    "sha256": "f066249b49c109464af7a9bf83fa07483b9543a8ca1a2ab04ae4362466863f59",
+    "tales": 10,
+    "file": "region-afri-en-free-v1.zip"
+   },
+   "parts": []
+  },
+  "namc": {
+   "name": {
+    "cs": "Severní Amerika a Karibik",
+    "en": "North America and the Caribbean"
+   },
+   "bundled": false,
+   "countries": [
+    "CA",
+    "CU",
+    "GD",
+    "GL",
+    "GT",
+    "HN",
+    "HT",
+    "JM",
+    "MX",
+    "PR",
+    "US"
+   ],
+   "free": {
+    "version": 1,
+    "size": 7462422,
+    "sha256": "92bb118cbf77e9b35604c2d0019b7caf7431b3dff07639113824e0ac32d46cfe",
+    "tales": 10,
+    "file": "region-namc-en-free-v1.zip"
+   },
+   "parts": []
+  },
+  "same": {
+   "name": {
+    "cs": "Jižní Amerika",
+    "en": "South America"
+   },
+   "bundled": false,
+   "countries": [
+    "AR",
+    "BO",
+    "BR",
+    "CL",
+    "CO",
+    "GY",
+    "PE",
+    "PY",
+    "UY",
+    "VE"
+   ],
+   "free": {
+    "version": 1,
+    "size": 6756090,
+    "sha256": "36fd1e65497dc80cb02314c5ca3fbc767d519e5dd168fa396abe8d329d7e2bbf",
+    "tales": 10,
+    "file": "region-same-en-free-v1.zip"
+   },
+   "parts": []
+  }
+ },
+ "countries": {
+  "ae": {
+   "name": {
+    "en": "United Arab Emirates"
+   },
+   "region": "MEAS",
+   "tales": 1,
+   "in": {
+    "free": 1,
+    "parts": {}
+   },
+   "coming": 0
+  },
+  "af": {
+   "name": {
+    "en": "Afghanistan"
+   },
+   "region": "INDI",
+   "tales": 1,
+   "in": {
+    "free": 1,
+    "parts": {}
+   },
+   "coming": 0
+  },
+  "al": {
+   "name": {
+    "en": "Albania"
+   },
+   "region": "MEDI",
+   "tales": 1,
+   "in": {
+    "free": 1,
+    "parts": {}
+   },
+   "coming": 0
+  },
+  "am": {
+   "name": {
+    "en": "Armenia"
+   },
+   "region": "EAST",
+   "tales": 2,
+   "in": {
+    "free": 2,
+    "parts": {}
+   },
+   "coming": 27
+  },
+  "ar": {
+   "name": {
+    "en": "Argentina"
+   },
+   "region": "SAME",
+   "tales": 1,
+   "in": {
+    "free": 1,
+    "parts": {}
+   },
+   "coming": 1
+  },
+  "at": {
+   "name": {
+    "en": "Austria"
+   },
+   "region": "DACH",
+   "tales": 3,
+   "in": {
+    "free": 3,
+    "parts": {}
+   },
+   "coming": 9
+  },
+  "au": {
+   "name": {
+    "en": "Australia"
+   },
+   "region": "SEAO",
+   "tales": 2,
+   "in": {
+    "free": 2,
+    "parts": {}
+   },
+   "coming": 26
+  },
+  "be": {
+   "name": {
+    "en": "Belgium"
+   },
+   "region": "FRBX",
+   "tales": 4,
+   "in": {
+    "free": 4,
+    "parts": {}
+   },
+   "coming": 50
+  },
+  "bg": {
+   "name": {
+    "en": "Bulgaria"
+   },
+   "region": "MEDI",
+   "tales": 1,
+   "in": {
+    "free": 1,
+    "parts": {}
+   },
+   "coming": 1
+  },
+  "bo": {
+   "name": {
+    "en": "Bolivia"
+   },
+   "region": "SAME",
+   "tales": 1,
+   "in": {
+    "free": 1,
+    "parts": {}
+   },
+   "coming": 0
+  },
+  "br": {
+   "name": {
+    "en": "Brazil"
+   },
+   "region": "SAME",
+   "tales": 1,
+   "in": {
+    "free": 1,
+    "parts": {}
+   },
+   "coming": 32
+  },
+  "ca": {
+   "name": {
+    "en": "Canada"
+   },
+   "region": "NAMC",
+   "tales": 2,
+   "in": {
+    "free": 2,
+    "parts": {}
+   },
+   "coming": 36
+  },
+  "cd": {
+   "name": {
+    "en": "Dem. Rep. Congo"
+   },
+   "region": "AFRI",
+   "tales": 1,
+   "in": {
+    "free": 1,
+    "parts": {}
+   },
+   "coming": 3
+  },
+  "cg": {
+   "name": {
+    "en": "Congo"
+   },
+   "region": "AFRI",
+   "tales": 1,
+   "in": {
+    "free": 1,
+    "parts": {}
+   },
+   "coming": 15
+  },
+  "ch": {
+   "name": {
+    "en": "Switzerland"
+   },
+   "region": "DACH",
+   "tales": 3,
+   "in": {
+    "free": 3,
+    "parts": {}
+   },
+   "coming": 20
+  },
+  "cl": {
+   "name": {
+    "en": "Chile"
+   },
+   "region": "SAME",
+   "tales": 1,
+   "in": {
+    "free": 1,
+    "parts": {}
+   },
+   "coming": 1
+  },
+  "cm": {
+   "name": {
+    "en": "Cameroon"
+   },
+   "region": "AFRI",
+   "tales": 1,
+   "in": {
+    "free": 1,
+    "parts": {}
+   },
+   "coming": 11
+  },
+  "cn": {
+   "name": {
+    "en": "China"
+   },
+   "region": "EASI",
+   "tales": 3,
+   "in": {
+    "free": 3,
+    "parts": {}
+   },
+   "coming": 28
+  },
+  "co": {
+   "name": {
+    "en": "Colombia"
+   },
+   "region": "SAME",
+   "tales": 1,
+   "in": {
+    "free": 1,
+    "parts": {}
+   },
+   "coming": 3
+  },
+  "cu": {
+   "name": {
+    "en": "Cuba"
+   },
+   "region": "NAMC",
+   "tales": 1,
+   "in": {
+    "free": 1,
+    "parts": {}
+   },
+   "coming": 11
+  },
+  "cy": {
+   "name": {
+    "en": "Cyprus"
+   },
+   "region": "MEAS",
+   "tales": 1,
+   "in": {
+    "free": 1,
+    "parts": {}
+   },
+   "coming": 0
+  },
+  "cz": {
+   "name": {
+    "en": "Czechia"
+   },
+   "region": "CZSK",
+   "tales": 109,
+   "in": {
+    "free": 9,
+    "parts": {
+     "1": 50,
+     "2": 50
+    }
+   },
+   "coming": 18
+  },
+  "de": {
+   "name": {
+    "en": "Germany"
+   },
+   "region": "DACH",
+   "tales": 4,
+   "in": {
+    "free": 4,
+    "parts": {}
+   },
+   "coming": 120
+  },
+  "dk": {
+   "name": {
+    "en": "Denmark"
+   },
+   "region": "NORD",
+   "tales": 2,
+   "in": {
+    "free": 2,
+    "parts": {}
+   },
+   "coming": 41
+  },
+  "dz": {
+   "name": {
+    "en": "Algeria"
+   },
+   "region": "AFRI",
+   "tales": 0,
+   "in": {
+    "free": 0,
+    "parts": {}
+   },
+   "coming": 1
+  },
+  "ee": {
+   "name": {
+    "en": "Estonia"
+   },
+   "region": "NORD",
+   "tales": 1,
+   "in": {
+    "free": 1,
+    "parts": {}
+   },
+   "coming": 3
+  },
+  "eg": {
+   "name": {
+    "en": "Egypt"
+   },
+   "region": "AFRI",
+   "tales": 1,
+   "in": {
+    "free": 1,
+    "parts": {}
+   },
+   "coming": 7
+  },
+  "es": {
+   "name": {
+    "en": "Spain"
+   },
+   "region": "IBER",
+   "tales": 5,
+   "in": {
+    "free": 5,
+    "parts": {}
+   },
+   "coming": 56
+  },
+  "fi": {
+   "name": {
+    "en": "Finland"
+   },
+   "region": "NORD",
+   "tales": 2,
+   "in": {
+    "free": 2,
+    "parts": {}
+   },
+   "coming": 5
+  },
+  "fj": {
+   "name": {
+    "en": "Fiji"
+   },
+   "region": "SEAO",
+   "tales": 2,
+   "in": {
+    "free": 2,
+    "parts": {}
+   },
+   "coming": 0
+  },
+  "fr": {
+   "name": {
+    "en": "France"
+   },
+   "region": "FRBX",
+   "tales": 3,
+   "in": {
+    "free": 3,
+    "parts": {}
+   },
+   "coming": 60
+  },
+  "ga": {
+   "name": {
+    "en": "Gabon"
+   },
+   "region": "AFRI",
+   "tales": 0,
+   "in": {
+    "free": 0,
+    "parts": {}
+   },
+   "coming": 2
+  },
+  "gb": {
+   "name": {
+    "en": "United Kingdom"
+   },
+   "region": "BRIT",
+   "tales": 4,
+   "in": {
+    "free": 4,
+    "parts": {}
+   },
+   "coming": 62
+  },
+  "gd": {
+   "name": {
+    "en": "GD"
+   },
+   "region": "NAMC",
+   "tales": 0,
+   "in": {
+    "free": 0,
+    "parts": {}
+   },
+   "coming": 1
+  },
+  "ge": {
+   "name": {
+    "en": "Georgia"
+   },
+   "region": "EAST",
+   "tales": 2,
+   "in": {
+    "free": 2,
+    "parts": {}
+   },
+   "coming": 45
+  },
+  "gh": {
+   "name": {
+    "en": "Ghana"
+   },
+   "region": "AFRI",
+   "tales": 1,
+   "in": {
+    "free": 1,
+    "parts": {}
+   },
+   "coming": 21
+  },
+  "gl": {
+   "name": {
+    "en": "Greenland"
+   },
+   "region": "NAMC",
+   "tales": 2,
+   "in": {
+    "free": 2,
+    "parts": {}
+   },
+   "coming": 10
+  },
+  "gr": {
+   "name": {
+    "en": "Greece"
+   },
+   "region": "MEDI",
+   "tales": 1,
+   "in": {
+    "free": 1,
+    "parts": {}
+   },
+   "coming": 314
+  },
+  "gt": {
+   "name": {
+    "en": "Guatemala"
+   },
+   "region": "NAMC",
+   "tales": 1,
+   "in": {
+    "free": 1,
+    "parts": {}
+   },
+   "coming": 3
+  },
+  "gu": {
+   "name": {
+    "en": "GU"
+   },
+   "region": "SEAO",
+   "tales": 0,
+   "in": {
+    "free": 0,
+    "parts": {}
+   },
+   "coming": 1
+  },
+  "gy": {
+   "name": {
+    "en": "Guyana"
+   },
+   "region": "SAME",
+   "tales": 1,
+   "in": {
+    "free": 1,
+    "parts": {}
+   },
+   "coming": 0
+  },
+  "hn": {
+   "name": {
+    "en": "Honduras"
+   },
+   "region": "NAMC",
+   "tales": 1,
+   "in": {
+    "free": 1,
+    "parts": {}
+   },
+   "coming": 0
+  },
+  "hr": {
+   "name": {
+    "en": "Croatia"
+   },
+   "region": "MEDI",
+   "tales": 1,
+   "in": {
+    "free": 1,
+    "parts": {}
+   },
+   "coming": 1
+  },
+  "ht": {
+   "name": {
+    "en": "Haiti"
+   },
+   "region": "NAMC",
+   "tales": 1,
+   "in": {
+    "free": 1,
+    "parts": {}
+   },
+   "coming": 0
+  },
+  "hu": {
+   "name": {
+    "en": "Hungary"
+   },
+   "region": "EAST",
+   "tales": 1,
+   "in": {
+    "free": 1,
+    "parts": {}
+   },
+   "coming": 6
+  },
+  "ie": {
+   "name": {
+    "en": "Ireland"
+   },
+   "region": "BRIT",
+   "tales": 3,
+   "in": {
+    "free": 3,
+    "parts": {}
+   },
+   "coming": 8
+  },
+  "im": {
+   "name": {
+    "en": "IM"
+   },
+   "region": "BRIT",
+   "tales": 3,
+   "in": {
+    "free": 3,
+    "parts": {}
+   },
+   "coming": 36
+  },
+  "in": {
+   "name": {
+    "en": "India"
+   },
+   "region": "INDI",
+   "tales": 1,
+   "in": {
+    "free": 1,
+    "parts": {}
+   },
+   "coming": 170
+  },
+  "iq": {
+   "name": {
+    "en": "Iraq"
+   },
+   "region": "MEAS",
+   "tales": 1,
+   "in": {
+    "free": 1,
+    "parts": {}
+   },
+   "coming": 14
+  },
+  "ir": {
+   "name": {
+    "en": "Iran"
+   },
+   "region": "MEAS",
+   "tales": 1,
+   "in": {
+    "free": 1,
+    "parts": {}
+   },
+   "coming": 13
+  },
+  "is": {
+   "name": {
+    "en": "Iceland"
+   },
+   "region": "NORD",
+   "tales": 2,
+   "in": {
+    "free": 2,
+    "parts": {}
+   },
+   "coming": 6
+  },
+  "it": {
+   "name": {
+    "en": "Italy"
+   },
+   "region": "MEDI",
+   "tales": 2,
+   "in": {
+    "free": 2,
+    "parts": {}
+   },
+   "coming": 18
+  },
+  "jm": {
+   "name": {
+    "en": "Jamaica"
+   },
+   "region": "NAMC",
+   "tales": 1,
+   "in": {
+    "free": 1,
+    "parts": {}
+   },
+   "coming": 121
+  },
+  "jp": {
+   "name": {
+    "en": "Japan"
+   },
+   "region": "EASI",
+   "tales": 3,
+   "in": {
+    "free": 3,
+    "parts": {}
+   },
+   "coming": 10
+  },
+  "ke": {
+   "name": {
+    "en": "Kenya"
+   },
+   "region": "AFRI",
+   "tales": 0,
+   "in": {
+    "free": 0,
+    "parts": {}
+   },
+   "coming": 1
+  },
+  "kg": {
+   "name": {
+    "en": "Kyrgyzstan"
+   },
+   "region": "MEAS",
+   "tales": 0,
+   "in": {
+    "free": 0,
+    "parts": {}
+   },
+   "coming": 3
+  },
+  "kr": {
+   "name": {
+    "en": "South Korea"
+   },
+   "region": "EASI",
+   "tales": 3,
+   "in": {
+    "free": 3,
+    "parts": {}
+   },
+   "coming": 71
+  },
+  "kz": {
+   "name": {
+    "en": "Kazakhstan"
+   },
+   "region": "MEAS",
+   "tales": 1,
+   "in": {
+    "free": 1,
+    "parts": {}
+   },
+   "coming": 6
+  },
+  "la": {
+   "name": {
+    "en": "Laos"
+   },
+   "region": "SEAO",
+   "tales": 1,
+   "in": {
+    "free": 1,
+    "parts": {}
+   },
+   "coming": 41
+  },
+  "lk": {
+   "name": {
+    "en": "Sri Lanka"
+   },
+   "region": "INDI",
+   "tales": 3,
+   "in": {
+    "free": 3,
+    "parts": {}
+   },
+   "coming": 175
+  },
+  "ls": {
+   "name": {
+    "en": "Lesotho"
+   },
+   "region": "AFRI",
+   "tales": 1,
+   "in": {
+    "free": 1,
+    "parts": {}
+   },
+   "coming": 2
+  },
+  "mg": {
+   "name": {
+    "en": "Madagascar"
+   },
+   "region": "AFRI",
+   "tales": 0,
+   "in": {
+    "free": 0,
+    "parts": {}
+   },
+   "coming": 1
+  },
+  "mm": {
+   "name": {
+    "en": "Myanmar"
+   },
+   "region": "SEAO",
+   "tales": 2,
+   "in": {
+    "free": 2,
+    "parts": {}
+   },
+   "coming": 14
+  },
+  "mn": {
+   "name": {
+    "en": "Mongolia"
+   },
+   "region": "EASI",
+   "tales": 1,
+   "in": {
+    "free": 1,
+    "parts": {}
+   },
+   "coming": 1
+  },
+  "mx": {
+   "name": {
+    "en": "Mexico"
+   },
+   "region": "NAMC",
+   "tales": 0,
+   "in": {
+    "free": 0,
+    "parts": {}
+   },
+   "coming": 17
+  },
+  "my": {
+   "name": {
+    "en": "Malaysia"
+   },
+   "region": "SEAO",
+   "tales": 2,
+   "in": {
+    "free": 2,
+    "parts": {}
+   },
+   "coming": 24
+  },
+  "mz": {
+   "name": {
+    "en": "Mozambique"
+   },
+   "region": "AFRI",
+   "tales": 0,
+   "in": {
+    "free": 0,
+    "parts": {}
+   },
+   "coming": 1
+  },
+  "na": {
+   "name": {
+    "en": "Namibia"
+   },
+   "region": "AFRI",
+   "tales": 0,
+   "in": {
+    "free": 0,
+    "parts": {}
+   },
+   "coming": 1
+  },
+  "ng": {
+   "name": {
+    "en": "Nigeria"
+   },
+   "region": "AFRI",
+   "tales": 1,
+   "in": {
+    "free": 1,
+    "parts": {}
+   },
+   "coming": 25
+  },
+  "nl": {
+   "name": {
+    "en": "Netherlands"
+   },
+   "region": "FRBX",
+   "tales": 3,
+   "in": {
+    "free": 3,
+    "parts": {}
+   },
+   "coming": 20
+  },
+  "no": {
+   "name": {
+    "en": "Norway"
+   },
+   "region": "NORD",
+   "tales": 2,
+   "in": {
+    "free": 2,
+    "parts": {}
+   },
+   "coming": 12
+  },
+  "pe": {
+   "name": {
+    "en": "Peru"
+   },
+   "region": "SAME",
+   "tales": 1,
+   "in": {
+    "free": 1,
+    "parts": {}
+   },
+   "coming": 2
+  },
+  "ph": {
+   "name": {
+    "en": "Philippines"
+   },
+   "region": "SEAO",
+   "tales": 1,
+   "in": {
+    "free": 1,
+    "parts": {}
+   },
+   "coming": 133
+  },
+  "pk": {
+   "name": {
+    "en": "Pakistan"
+   },
+   "region": "INDI",
+   "tales": 5,
+   "in": {
+    "free": 5,
+    "parts": {}
+   },
+   "coming": 16
+  },
+  "pl": {
+   "name": {
+    "en": "Poland"
+   },
+   "region": "EAST",
+   "tales": 2,
+   "in": {
+    "free": 2,
+    "parts": {}
+   },
+   "coming": 7
+  },
+  "pr": {
+   "name": {
+    "en": "Puerto Rico"
+   },
+   "region": "NAMC",
+   "tales": 0,
+   "in": {
+    "free": 0,
+    "parts": {}
+   },
+   "coming": 7
+  },
+  "pt": {
+   "name": {
+    "en": "Portugal"
+   },
+   "region": "IBER",
+   "tales": 5,
+   "in": {
+    "free": 5,
+    "parts": {}
+   },
+   "coming": 40
+  },
+  "py": {
+   "name": {
+    "en": "Paraguay"
+   },
+   "region": "SAME",
+   "tales": 1,
+   "in": {
+    "free": 1,
+    "parts": {}
+   },
+   "coming": 0
+  },
+  "ro": {
+   "name": {
+    "en": "Romania"
+   },
+   "region": "MEDI",
+   "tales": 2,
+   "in": {
+    "free": 2,
+    "parts": {}
+   },
+   "coming": 121
+  },
+  "rs": {
+   "name": {
+    "en": "Serbia"
+   },
+   "region": "MEDI",
+   "tales": 1,
+   "in": {
+    "free": 1,
+    "parts": {}
+   },
+   "coming": 26
+  },
+  "ru": {
+   "name": {
+    "en": "Russia"
+   },
+   "region": "EAST",
+   "tales": 1,
+   "in": {
+    "free": 1,
+    "parts": {}
+   },
+   "coming": 30
+  },
+  "sa": {
+   "name": {
+    "en": "Saudi Arabia"
+   },
+   "region": "MEAS",
+   "tales": 1,
+   "in": {
+    "free": 1,
+    "parts": {}
+   },
+   "coming": 0
+  },
+  "se": {
+   "name": {
+    "en": "Sweden"
+   },
+   "region": "NORD",
+   "tales": 1,
+   "in": {
+    "free": 1,
+    "parts": {}
+   },
+   "coming": 5
+  },
+  "si": {
+   "name": {
+    "en": "Slovenia"
+   },
+   "region": "MEDI",
+   "tales": 1,
+   "in": {
+    "free": 1,
+    "parts": {}
+   },
+   "coming": 1
+  },
+  "sk": {
+   "name": {
+    "en": "Slovakia"
+   },
+   "region": "CZSK",
+   "tales": 1,
+   "in": {
+    "free": 1,
+    "parts": {}
+   },
+   "coming": 0
+  },
+  "sl": {
+   "name": {
+    "en": "Sierra Leone"
+   },
+   "region": "AFRI",
+   "tales": 1,
+   "in": {
+    "free": 1,
+    "parts": {}
+   },
+   "coming": 38
+  },
+  "tj": {
+   "name": {
+    "en": "Tajikistan"
+   },
+   "region": "MEAS",
+   "tales": 0,
+   "in": {
+    "free": 0,
+    "parts": {}
+   },
+   "coming": 1
+  },
+  "tm": {
+   "name": {
+    "en": "Turkmenistan"
+   },
+   "region": "MEAS",
+   "tales": 1,
+   "in": {
+    "free": 1,
+    "parts": {}
+   },
+   "coming": 0
+  },
+  "tn": {
+   "name": {
+    "en": "Tunisia"
+   },
+   "region": "AFRI",
+   "tales": 0,
+   "in": {
+    "free": 0,
+    "parts": {}
+   },
+   "coming": 2
+  },
+  "tr": {
+   "name": {
+    "en": "Turkey"
+   },
+   "region": "MEAS",
+   "tales": 2,
+   "in": {
+    "free": 2,
+    "parts": {}
+   },
+   "coming": 55
+  },
+  "tz": {
+   "name": {
+    "en": "Tanzania"
+   },
+   "region": "AFRI",
+   "tales": 1,
+   "in": {
+    "free": 1,
+    "parts": {}
+   },
+   "coming": 14
+  },
+  "ua": {
+   "name": {
+    "en": "Ukraine"
+   },
+   "region": "EAST",
+   "tales": 2,
+   "in": {
+    "free": 2,
+    "parts": {}
+   },
+   "coming": 20
+  },
+  "us": {
+   "name": {
+    "en": "United States of America"
+   },
+   "region": "NAMC",
+   "tales": 1,
+   "in": {
+    "free": 1,
+    "parts": {}
+   },
+   "coming": 90
+  },
+  "uy": {
+   "name": {
+    "en": "Uruguay"
+   },
+   "region": "SAME",
+   "tales": 1,
+   "in": {
+    "free": 1,
+    "parts": {}
+   },
+   "coming": 0
+  },
+  "ve": {
+   "name": {
+    "en": "Venezuela"
+   },
+   "region": "SAME",
+   "tales": 1,
+   "in": {
+    "free": 1,
+    "parts": {}
+   },
+   "coming": 3
+  },
+  "ye": {
+   "name": {
+    "en": "Yemen"
+   },
+   "region": "MEAS",
+   "tales": 1,
+   "in": {
+    "free": 1,
+    "parts": {}
+   },
+   "coming": 0
+  },
+  "za": {
+   "name": {
+    "en": "South Africa"
+   },
+   "region": "AFRI",
+   "tales": 1,
+   "in": {
+    "free": 1,
+    "parts": {}
+   },
+   "coming": 46
+  },
+  "zm": {
+   "name": {
+    "en": "Zambia"
+   },
+   "region": "AFRI",
+   "tales": 0,
+   "in": {
+    "free": 0,
+    "parts": {}
+   },
+   "coming": 1
+  }
+ }
+}
