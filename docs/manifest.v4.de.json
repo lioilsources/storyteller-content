@@ -11,7 +11,8 @@
   "czsk": {
    "name": {
     "cs": "Česko a Slovensko",
-    "en": "Czechia and Slovakia"
+    "en": "Czechia and Slovakia",
+    "de": "Tschechien und Slowakei"
    },
    "bundled": false,
    "countries": [
@@ -49,7 +50,8 @@
   "dach": {
    "name": {
     "cs": "Německy mluvící země",
-    "en": "German-speaking lands"
+    "en": "German-speaking lands",
+    "de": "Deutschsprachige Länder"
    },
    "bundled": false,
    "countries": [
@@ -69,7 +71,8 @@
   "brit": {
    "name": {
     "cs": "Britské ostrovy",
-    "en": "British Isles"
+    "en": "British Isles",
+    "de": "Britische Inseln"
    },
    "bundled": false,
    "countries": [
@@ -89,7 +92,8 @@
   "frbx": {
    "name": {
     "cs": "Francie a Benelux",
-    "en": "France and Benelux"
+    "en": "France and Benelux",
+    "de": "Frankreich und Benelux"
    },
    "bundled": false,
    "countries": [
@@ -109,7 +113,8 @@
   "iber": {
    "name": {
     "cs": "Iberie",
-    "en": "Iberia"
+    "en": "Iberia",
+    "de": "Iberien"
    },
    "bundled": false,
    "countries": [
@@ -128,7 +133,8 @@
   "medi": {
    "name": {
     "cs": "Itálie, Řecko a Balkán",
-    "en": "Italy, Greece and the Balkans"
+    "en": "Italy, Greece and the Balkans",
+    "de": "Italien, Griechenland und Balkan"
    },
    "bundled": false,
    "countries": [
@@ -153,7 +159,8 @@
   "nord": {
    "name": {
     "cs": "Sever",
-    "en": "The North"
+    "en": "The North",
+    "de": "Der Norden"
    },
    "bundled": false,
    "countries": [
@@ -176,7 +183,8 @@
   "east": {
    "name": {
     "cs": "Východní Evropa a Kavkaz",
-    "en": "Eastern Europe and the Caucasus"
+    "en": "Eastern Europe and the Caucasus",
+    "de": "Osteuropa und Kaukasus"
    },
    "bundled": false,
    "countries": [
@@ -199,7 +207,8 @@
   "indi": {
    "name": {
     "cs": "Indie a jižní Asie",
-    "en": "India and South Asia"
+    "en": "India and South Asia",
+    "de": "Indien und Südasien"
    },
    "bundled": false,
    "countries": [
@@ -220,7 +229,8 @@
   "easi": {
    "name": {
     "cs": "Východní Asie",
-    "en": "East Asia"
+    "en": "East Asia",
+    "de": "Ostasien"
    },
    "bundled": false,
    "countries": [
@@ -241,7 +251,8 @@
   "seao": {
    "name": {
     "cs": "Jihovýchodní Asie a Oceánie",
-    "en": "Southeast Asia and Oceania"
+    "en": "Southeast Asia and Oceania",
+    "de": "Südostasien und Ozeanien"
    },
    "bundled": false,
    "countries": [
@@ -265,7 +276,8 @@
   "meas": {
    "name": {
     "cs": "Blízký východ a Střední Asie",
-    "en": "Middle East and Central Asia"
+    "en": "Middle East and Central Asia",
+    "de": "Naher Osten und Zentralasien"
    },
    "bundled": false,
    "countries": [
@@ -293,7 +305,8 @@
   "afri": {
    "name": {
     "cs": "Afrika",
-    "en": "Africa"
+    "en": "Africa",
+    "de": "Afrika"
    },
    "bundled": false,
    "countries": [
@@ -328,7 +341,8 @@
   "namc": {
    "name": {
     "cs": "Severní Amerika a Karibik",
-    "en": "North America and the Caribbean"
+    "en": "North America and the Caribbean",
+    "de": "Nordamerika und Karibik"
    },
    "bundled": false,
    "countries": [
@@ -356,7 +370,8 @@
   "same": {
    "name": {
     "cs": "Jižní Amerika",
-    "en": "South America"
+    "en": "South America",
+    "de": "Südamerika"
    },
    "bundled": false,
    "countries": [
