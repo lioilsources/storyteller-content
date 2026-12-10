@@ -12,7 +12,10 @@
    "name": {
     "cs": "Česko a Slovensko",
     "en": "Czechia and Slovakia",
-    "de": "Tschechien und Slowakei"
+    "de": "Tschechien und Slowakei",
+    "pt": "Tchéquia e Eslováquia",
+    "es": "Chequia y Eslovaquia",
+    "fr": "Tchéquie et Slovaquie"
    },
    "bundled": false,
    "countries": [
@@ -20,28 +23,28 @@
     "SK"
    ],
    "free": {
-    "version": 1,
-    "size": 13116933,
-    "sha256": "5e4978331325892f21d234913b2defcd68c757473e26b8d782982622ac1f6a52",
+    "version": 2,
+    "size": 13886383,
+    "sha256": "631b48d6f508335050106e7240b2643e4465033bfd9d5ccfce74d3da80d896b9",
     "tales": 10,
-    "file": "region-czsk-de-free-v1.zip"
+    "file": "region-czsk-de-free-v2.zip"
    },
    "parts": [
     {
      "n": 1,
      "product_id": "pack_czsk_1",
-     "version": 1,
-     "size": 64947941,
-     "sha256": "e2a91dd846a54b9bef1c1ef6971fd4a595b4affd4e6294c57ca292fd40a13e49",
+     "version": 2,
+     "size": 68570123,
+     "sha256": "511bc9907220f51c0b720f58fd6d895c720f8c97721741114bf1964858b33b7f",
      "tales": 50,
      "file": "czsk-p1-de.zip"
     },
     {
      "n": 2,
      "product_id": "pack_czsk_2",
-     "version": 1,
-     "size": 61218173,
-     "sha256": "f046f5e7dc65f8890eaa40b8aee027e0eb651ee3d7a41ced9ca44ce57528667c",
+     "version": 2,
+     "size": 64140110,
+     "sha256": "f703efa3cd800d90f6c87cad95d6cc36e000598d2667a14eda8a42b582d6c21c",
      "tales": 50,
      "file": "czsk-p2-de.zip"
     }
@@ -51,7 +54,10 @@
    "name": {
     "cs": "Německy mluvící země",
     "en": "German-speaking lands",
-    "de": "Deutschsprachige Länder"
+    "de": "Deutschsprachige Länder",
+    "pt": "Países de língua alemã",
+    "es": "Países de habla alemana",
+    "fr": "Pays germanophones"
    },
    "bundled": false,
    "countries": [
@@ -60,11 +66,11 @@
     "DE"
    ],
    "free": {
-    "version": 1,
-    "size": 10261995,
-    "sha256": "390d18c43fee7397ac3eafe4fe5002e8e19802105571af72fde2ac7939ef4b1e",
+    "version": 2,
+    "size": 10265353,
+    "sha256": "d0037348b071261d2dbde9138aa5cfe41ca5f41bab1d8bf209fd2da5895fd70d",
     "tales": 10,
-    "file": "region-dach-de-free-v1.zip"
+    "file": "region-dach-de-free-v2.zip"
    },
    "parts": []
   },
@@ -72,7 +78,10 @@
    "name": {
     "cs": "Britské ostrovy",
     "en": "British Isles",
-    "de": "Britische Inseln"
+    "de": "Britische Inseln",
+    "pt": "Ilhas Britânicas",
+    "es": "Islas Británicas",
+    "fr": "Îles Britanniques"
    },
    "bundled": false,
    "countries": [
@@ -81,11 +90,11 @@
     "IM"
    ],
    "free": {
-    "version": 1,
-    "size": 9646360,
-    "sha256": "62807c5ad3009b46c89c853b83463e713af9d572fde88ac76b134c7014f8361b",
+    "version": 2,
+    "size": 9649654,
+    "sha256": "e2b3f2038079a7f3a1e78cfa899cba52f4d86167d5e011ac97c8ec523d17b26d",
     "tales": 10,
-    "file": "region-brit-de-free-v1.zip"
+    "file": "region-brit-de-free-v2.zip"
    },
    "parts": []
   },
@@ -93,7 +102,10 @@
    "name": {
     "cs": "Francie a Benelux",
     "en": "France and Benelux",
-    "de": "Frankreich und Benelux"
+    "de": "Frankreich und Benelux",
+    "pt": "França e Benelux",
+    "es": "Francia y Benelux",
+    "fr": "France et Benelux"
    },
    "bundled": false,
    "countries": [
@@ -102,11 +114,11 @@
     "NL"
    ],
    "free": {
-    "version": 1,
-    "size": 10770538,
-    "sha256": "e09a5d5af96afa4c1bb0a7887b6d5cf3e227a1b3c848cd15d3a4aefd0c2da22a",
+    "version": 2,
+    "size": 10774485,
+    "sha256": "854a66b299a1f400d9daaeacda6ad16e40c21a6dea89f53e225da01977602adc",
     "tales": 10,
-    "file": "region-frbx-de-free-v1.zip"
+    "file": "region-frbx-de-free-v2.zip"
    },
    "parts": []
   },
@@ -114,7 +126,10 @@
    "name": {
     "cs": "Iberie",
     "en": "Iberia",
-    "de": "Iberien"
+    "de": "Iberien",
+    "pt": "Península Ibérica",
+    "es": "Iberia",
+    "fr": "Péninsule Ibérique"
    },
    "bundled": false,
    "countries": [
@@ -122,11 +137,11 @@
     "PT"
    ],
    "free": {
-    "version": 1,
-    "size": 9684768,
-    "sha256": "eae788936ea77671e1e3d60fae26dc0b8d0ef9ff66942d52b0b590454e3fa870",
+    "version": 2,
+    "size": 9688209,
+    "sha256": "b2c7d829063de3258667043c17c48f6c5b49ffd5f29861c90f0e9518ee535fb3",
     "tales": 10,
-    "file": "region-iber-de-free-v1.zip"
+    "file": "region-iber-de-free-v2.zip"
    },
    "parts": []
   },
@@ -134,7 +149,10 @@
    "name": {
     "cs": "Itálie, Řecko a Balkán",
     "en": "Italy, Greece and the Balkans",
-    "de": "Italien, Griechenland und Balkan"
+    "de": "Italien, Griechenland und Balkan",
+    "pt": "Itália, Grécia e Bálcãs",
+    "es": "Italia, Grecia y los Balcanes",
+    "fr": "Italie, Grèce et Balkans"
    },
    "bundled": false,
    "countries": [
@@ -148,11 +166,11 @@
     "SI"
    ],
    "free": {
-    "version": 1,
-    "size": 9752317,
-    "sha256": "9f8eb73aad66cd0ddb0af5757edf3b1f65ed3b6e77d7d2e6ded6844b2a9266bd",
+    "version": 2,
+    "size": 9755869,
+    "sha256": "8f7649d2d20cc107f2b5b3a739eb10e67abf1b0c693e19af13595987f1c51eea",
     "tales": 10,
-    "file": "region-medi-de-free-v1.zip"
+    "file": "region-medi-de-free-v2.zip"
    },
    "parts": []
   },
@@ -160,7 +178,10 @@
    "name": {
     "cs": "Sever",
     "en": "The North",
-    "de": "Der Norden"
+    "de": "Der Norden",
+    "pt": "O Norte",
+    "es": "El Norte",
+    "fr": "Le Nord"
    },
    "bundled": false,
    "countries": [
@@ -172,11 +193,11 @@
     "SE"
    ],
    "free": {
-    "version": 1,
-    "size": 9967081,
-    "sha256": "efe56bce79512479217adf55f95158e7a871eb4a2f7e5157199f6f1eb803887f",
+    "version": 2,
+    "size": 9969544,
+    "sha256": "39c7c6509d138063eb151f45c89115669c7ddc7c8ab8f8e78193678d070df57d",
     "tales": 10,
-    "file": "region-nord-de-free-v1.zip"
+    "file": "region-nord-de-free-v2.zip"
    },
    "parts": []
   },
@@ -184,7 +205,10 @@
    "name": {
     "cs": "Východní Evropa a Kavkaz",
     "en": "Eastern Europe and the Caucasus",
-    "de": "Osteuropa und Kaukasus"
+    "de": "Osteuropa und Kaukasus",
+    "pt": "Leste Europeu e Cáucaso",
+    "es": "Europa del Este y el Cáucaso",
+    "fr": "Europe de l’Est et Caucase"
    },
    "bundled": false,
    "countries": [
@@ -196,11 +220,11 @@
     "UA"
    ],
    "free": {
-    "version": 1,
-    "size": 9811479,
-    "sha256": "704579f76e2ed8e96fd6c4ba8395d9c71b47058702c6950de605f3e4b73b7dd9",
+    "version": 2,
+    "size": 9815070,
+    "sha256": "a821d3fc5b7af81fe6eb3d44ae619d1b834b7d386e6091682bf93cce521afeea",
     "tales": 10,
-    "file": "region-east-de-free-v1.zip"
+    "file": "region-east-de-free-v2.zip"
    },
    "parts": []
   },
@@ -208,7 +232,10 @@
    "name": {
     "cs": "Indie a jižní Asie",
     "en": "India and South Asia",
-    "de": "Indien und Südasien"
+    "de": "Indien und Südasien",
+    "pt": "Índia e Sul da Ásia",
+    "es": "India y el sur de Asia",
+    "fr": "Inde et Asie du Sud"
    },
    "bundled": false,
    "countries": [
@@ -218,11 +245,11 @@
     "PK"
    ],
    "free": {
-    "version": 1,
-    "size": 10246586,
-    "sha256": "b79ab0fa1813aa5a461a5a8202b41fec7aa82db821e1030218c081d3a5f48214",
+    "version": 2,
+    "size": 10250922,
+    "sha256": "86a99ece9dc4aaeeaee2cff4e1e761e3fbea49575cc54b62dee4a9bcbd7f8953",
     "tales": 10,
-    "file": "region-indi-de-free-v1.zip"
+    "file": "region-indi-de-free-v2.zip"
    },
    "parts": []
   },
@@ -230,7 +257,10 @@
    "name": {
     "cs": "Východní Asie",
     "en": "East Asia",
-    "de": "Ostasien"
+    "de": "Ostasien",
+    "pt": "Leste da Ásia",
+    "es": "Asia Oriental",
+    "fr": "Asie de l’Est"
    },
    "bundled": false,
    "countries": [
@@ -240,11 +270,11 @@
     "MN"
    ],
    "free": {
-    "version": 1,
-    "size": 10033060,
-    "sha256": "a552a74f40209fce4ca367b99dd0b737757f8d36174247115a70b06f439fede2",
+    "version": 2,
+    "size": 10037158,
+    "sha256": "c6befb83456db42ffe80b49e87609dd46a627599f9646be00315847297dafdb8",
     "tales": 10,
-    "file": "region-easi-de-free-v1.zip"
+    "file": "region-easi-de-free-v2.zip"
    },
    "parts": []
   },
@@ -252,7 +282,10 @@
    "name": {
     "cs": "Jihovýchodní Asie a Oceánie",
     "en": "Southeast Asia and Oceania",
-    "de": "Südostasien und Ozeanien"
+    "de": "Südostasien und Ozeanien",
+    "pt": "Sudeste Asiático e Oceania",
+    "es": "Sudeste Asiático y Oceanía",
+    "fr": "Asie du Sud-Est et Océanie"
    },
    "bundled": false,
    "countries": [
@@ -265,11 +298,11 @@
     "PH"
    ],
    "free": {
-    "version": 1,
-    "size": 10319099,
-    "sha256": "c3bc2b24726cf929b7c3e2a5724df677b4909d0baecaeab0bc40676287ad8c49",
+    "version": 2,
+    "size": 10322911,
+    "sha256": "8346d518e5b07b39722dbc73b7b446d8c0f61a82e94b33ff3e32a4c0ae49cf82",
     "tales": 10,
-    "file": "region-seao-de-free-v1.zip"
+    "file": "region-seao-de-free-v2.zip"
    },
    "parts": []
   },
@@ -277,7 +310,10 @@
    "name": {
     "cs": "Blízký východ a Střední Asie",
     "en": "Middle East and Central Asia",
-    "de": "Naher Osten und Zentralasien"
+    "de": "Naher Osten und Zentralasien",
+    "pt": "Oriente Médio e Ásia Central",
+    "es": "Oriente Medio y Asia Central",
+    "fr": "Moyen-Orient et Asie centrale"
    },
    "bundled": false,
    "countries": [
@@ -294,11 +330,11 @@
     "YE"
    ],
    "free": {
-    "version": 1,
-    "size": 10081758,
-    "sha256": "e81616e30928c6c2b5bd267b8593eb7ae4cea8e81f09ed3f8390eff97a19cafe",
+    "version": 2,
+    "size": 10086292,
+    "sha256": "52786c4fb242b019687570ae748d93100599b8a65ae6a4079fe5e94a2925bdc1",
     "tales": 10,
-    "file": "region-meas-de-free-v1.zip"
+    "file": "region-meas-de-free-v2.zip"
    },
    "parts": []
   },
@@ -306,7 +342,10 @@
    "name": {
     "cs": "Afrika",
     "en": "Africa",
-    "de": "Afrika"
+    "de": "Afrika",
+    "pt": "África",
+    "es": "África",
+    "fr": "Afrique"
    },
    "bundled": false,
    "countries": [
@@ -330,11 +369,11 @@
     "ZM"
    ],
    "free": {
-    "version": 1,
-    "size": 9674089,
-    "sha256": "5d12954fc38b70b7204af6a2118402d19a5332eae424b00eb165da69a13b169b",
+    "version": 2,
+    "size": 9678188,
+    "sha256": "5f04aff7fbe8a15e9d82b1f5facc8aed25222a843e2b33f3792bf18796102296",
     "tales": 10,
-    "file": "region-afri-de-free-v1.zip"
+    "file": "region-afri-de-free-v2.zip"
    },
    "parts": []
   },
@@ -342,7 +381,10 @@
    "name": {
     "cs": "Severní Amerika a Karibik",
     "en": "North America and the Caribbean",
-    "de": "Nordamerika und Karibik"
+    "de": "Nordamerika und Karibik",
+    "pt": "América do Norte e Caribe",
+    "es": "Norteamérica y el Caribe",
+    "fr": "Amérique du Nord et Caraïbes"
    },
    "bundled": false,
    "countries": [
@@ -359,11 +401,11 @@
     "US"
    ],
    "free": {
-    "version": 1,
-    "size": 10811685,
-    "sha256": "8b01ae3b54321ff528948b2584777b89775d678ce2aa35791de316af1e8d60d0",
+    "version": 2,
+    "size": 10813949,
+    "sha256": "7a0a915b082058b238a352b61f73461fb1c81354dc124e21c87eea77a5614b1a",
     "tales": 10,
-    "file": "region-namc-de-free-v1.zip"
+    "file": "region-namc-de-free-v2.zip"
    },
    "parts": []
   },
@@ -371,7 +413,10 @@
    "name": {
     "cs": "Jižní Amerika",
     "en": "South America",
-    "de": "Südamerika"
+    "de": "Südamerika",
+    "pt": "América do Sul",
+    "es": "Sudamérica",
+    "fr": "Amérique du Sud"
    },
    "bundled": false,
    "countries": [
@@ -387,11 +432,11 @@
     "VE"
    ],
    "free": {
-    "version": 1,
-    "size": 8690321,
-    "sha256": "c3b092d32c260dd6b54faa35240a22bad9b03cddbbd5946edaf4679ebe1111c4",
+    "version": 2,
+    "size": 8692973,
+    "sha256": "8afa2bfc7ff15256fd4fad4c46afa16b41df082d5040dfe28be9d1bab9d389f5",
     "tales": 10,
-    "file": "region-same-de-free-v1.zip"
+    "file": "region-same-de-free-v2.zip"
    },
    "parts": []
   }
