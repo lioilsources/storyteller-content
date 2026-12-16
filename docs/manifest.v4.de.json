@@ -23,28 +23,28 @@
     "SK"
    ],
    "free": {
-    "version": 2,
-    "size": 13886383,
-    "sha256": "631b48d6f508335050106e7240b2643e4465033bfd9d5ccfce74d3da80d896b9",
+    "version": 3,
+    "size": 13886372,
+    "sha256": "eb4839412e2a6bc0294c24806c30cd5cb07d1edd4852e1b34bfb05cd50e82096",
     "tales": 10,
-    "file": "region-czsk-de-free-v2.zip"
+    "file": "region-czsk-de-free-v3.zip"
    },
    "parts": [
     {
      "n": 1,
      "product_id": "pack_czsk_1",
-     "version": 2,
-     "size": 68570123,
-     "sha256": "511bc9907220f51c0b720f58fd6d895c720f8c97721741114bf1964858b33b7f",
+     "version": 3,
+     "size": 68570241,
+     "sha256": "f65807e6222a8bdf0f914953d3eca672553cb9098ca3aeb4935ae2a770644a90",
      "tales": 50,
      "file": "czsk-p1-de.zip"
     },
     {
      "n": 2,
      "product_id": "pack_czsk_2",
-     "version": 2,
-     "size": 64140110,
-     "sha256": "f703efa3cd800d90f6c87cad95d6cc36e000598d2667a14eda8a42b582d6c21c",
+     "version": 3,
+     "size": 64140002,
+     "sha256": "cbe0cccf383d8d1c8950615dd9a01219d225ae09ccdf486b69e35dad86f1867e",
      "tales": 50,
      "file": "czsk-p2-de.zip"
     }
@@ -66,11 +66,11 @@
     "DE"
    ],
    "free": {
-    "version": 2,
-    "size": 10265353,
-    "sha256": "d0037348b071261d2dbde9138aa5cfe41ca5f41bab1d8bf209fd2da5895fd70d",
+    "version": 3,
+    "size": 10265334,
+    "sha256": "8cec3d19f2bd619754ecbee2a1c332adef95b8de85729c54c00235151c8849b6",
     "tales": 10,
-    "file": "region-dach-de-free-v2.zip"
+    "file": "region-dach-de-free-v3.zip"
    },
    "parts": []
   },
@@ -90,11 +90,11 @@
     "IM"
    ],
    "free": {
-    "version": 2,
-    "size": 9649654,
-    "sha256": "e2b3f2038079a7f3a1e78cfa899cba52f4d86167d5e011ac97c8ec523d17b26d",
+    "version": 3,
+    "size": 9649646,
+    "sha256": "fe4ddbb259a401992ea6c8d5c004fdb8cc2680229b9a14adabb99d7003cafaf8",
     "tales": 10,
-    "file": "region-brit-de-free-v2.zip"
+    "file": "region-brit-de-free-v3.zip"
    },
    "parts": []
   },
@@ -114,11 +114,11 @@
     "NL"
    ],
    "free": {
-    "version": 2,
-    "size": 10774485,
-    "sha256": "854a66b299a1f400d9daaeacda6ad16e40c21a6dea89f53e225da01977602adc",
+    "version": 3,
+    "size": 10774509,
+    "sha256": "cb5a7452c36f842dc1cbcf16da0004737330aea8b9a34262d93424f746ead36b",
     "tales": 10,
-    "file": "region-frbx-de-free-v2.zip"
+    "file": "region-frbx-de-free-v3.zip"
    },
    "parts": []
   },
@@ -137,11 +137,11 @@
     "PT"
    ],
    "free": {
-    "version": 2,
-    "size": 9688209,
-    "sha256": "b2c7d829063de3258667043c17c48f6c5b49ffd5f29861c90f0e9518ee535fb3",
+    "version": 3,
+    "size": 9688232,
+    "sha256": "02b1281696c8d8197c12ecab821c2da11e336ed22adbb2e9a8df3a9fac51fcf0",
     "tales": 10,
-    "file": "region-iber-de-free-v2.zip"
+    "file": "region-iber-de-free-v3.zip"
    },
    "parts": []
   },
@@ -166,11 +166,11 @@
     "SI"
    ],
    "free": {
-    "version": 2,
-    "size": 9755869,
-    "sha256": "8f7649d2d20cc107f2b5b3a739eb10e67abf1b0c693e19af13595987f1c51eea",
+    "version": 3,
+    "size": 9755841,
+    "sha256": "4cf6ac02deab342c8d64be9eb50517b14089cb9b9911b94707994b59802f3f76",
     "tales": 10,
-    "file": "region-medi-de-free-v2.zip"
+    "file": "region-medi-de-free-v3.zip"
    },
    "parts": []
   },
@@ -193,11 +193,11 @@
     "SE"
    ],
    "free": {
-    "version": 2,
-    "size": 9969544,
-    "sha256": "39c7c6509d138063eb151f45c89115669c7ddc7c8ab8f8e78193678d070df57d",
+    "version": 3,
+    "size": 9969491,
+    "sha256": "f420dd26e09c53814657ee7c6d38514b564526d641d764baaf22378002d895fa",
     "tales": 10,
-    "file": "region-nord-de-free-v2.zip"
+    "file": "region-nord-de-free-v3.zip"
    },
    "parts": []
   },
@@ -220,11 +220,11 @@
     "UA"
    ],
    "free": {
-    "version": 2,
-    "size": 9815070,
-    "sha256": "a821d3fc5b7af81fe6eb3d44ae619d1b834b7d386e6091682bf93cce521afeea",
+    "version": 3,
+    "size": 9815147,
+    "sha256": "139c977c556ad2ff423e618b29680b8afaa02c5520c4a5933b132a9f6c05272d",
     "tales": 10,
-    "file": "region-east-de-free-v2.zip"
+    "file": "region-east-de-free-v3.zip"
    },
    "parts": []
   },
@@ -245,11 +245,11 @@
     "PK"
    ],
    "free": {
-    "version": 2,
-    "size": 10250922,
-    "sha256": "86a99ece9dc4aaeeaee2cff4e1e761e3fbea49575cc54b62dee4a9bcbd7f8953",
+    "version": 3,
+    "size": 10251010,
+    "sha256": "eedcb07f9f963d14b952cec201332827adba52ed7a5597a778bdb4aa1dd025b7",
     "tales": 10,
-    "file": "region-indi-de-free-v2.zip"
+    "file": "region-indi-de-free-v3.zip"
    },
    "parts": []
   },
@@ -270,11 +270,11 @@
     "MN"
    ],
    "free": {
-    "version": 2,
-    "size": 10037158,
-    "sha256": "c6befb83456db42ffe80b49e87609dd46a627599f9646be00315847297dafdb8",
+    "version": 3,
+    "size": 10037109,
+    "sha256": "c5ea33be1dd9f6bca17ba836e0d64efc0d59a84ad26a27369ad8b003bf153b03",
     "tales": 10,
-    "file": "region-easi-de-free-v2.zip"
+    "file": "region-easi-de-free-v3.zip"
    },
    "parts": []
   },
@@ -298,11 +298,11 @@
     "PH"
    ],
    "free": {
-    "version": 2,
-    "size": 10322911,
-    "sha256": "8346d518e5b07b39722dbc73b7b446d8c0f61a82e94b33ff3e32a4c0ae49cf82",
+    "version": 3,
+    "size": 10322966,
+    "sha256": "9cabafce838b97b8cb81b9921c627a5d429d293b41241005dbff7d0608107a02",
     "tales": 10,
-    "file": "region-seao-de-free-v2.zip"
+    "file": "region-seao-de-free-v3.zip"
    },
    "parts": []
   },
@@ -330,11 +330,11 @@
     "YE"
    ],
    "free": {
-    "version": 2,
-    "size": 10086292,
-    "sha256": "52786c4fb242b019687570ae748d93100599b8a65ae6a4079fe5e94a2925bdc1",
+    "version": 3,
+    "size": 10086236,
+    "sha256": "f05cca21b35f1cf3e108b29e3091ba87cd1fcaaac85e9c13e24c4e02613bcdf2",
     "tales": 10,
-    "file": "region-meas-de-free-v2.zip"
+    "file": "region-meas-de-free-v3.zip"
    },
    "parts": []
   },
@@ -369,11 +369,11 @@
     "ZM"
    ],
    "free": {
-    "version": 2,
-    "size": 9678188,
-    "sha256": "5f04aff7fbe8a15e9d82b1f5facc8aed25222a843e2b33f3792bf18796102296",
+    "version": 3,
+    "size": 9678028,
+    "sha256": "07055fd74dfe80eda6479c74827e570ce21791fb79a4130a9a51913ce42bc28b",
     "tales": 10,
-    "file": "region-afri-de-free-v2.zip"
+    "file": "region-afri-de-free-v3.zip"
    },
    "parts": []
   },
@@ -401,11 +401,11 @@
     "US"
    ],
    "free": {
-    "version": 2,
-    "size": 10813949,
-    "sha256": "7a0a915b082058b238a352b61f73461fb1c81354dc124e21c87eea77a5614b1a",
+    "version": 3,
+    "size": 10814034,
+    "sha256": "d45594d150a35611c6541032676f83f278768095daf4378b06cb0772777bc6aa",
     "tales": 10,
-    "file": "region-namc-de-free-v2.zip"
+    "file": "region-namc-de-free-v3.zip"
    },
    "parts": []
   },
@@ -432,11 +432,11 @@
     "VE"
    ],
    "free": {
-    "version": 2,
-    "size": 8692973,
-    "sha256": "8afa2bfc7ff15256fd4fad4c46afa16b41df082d5040dfe28be9d1bab9d389f5",
+    "version": 3,
+    "size": 8692941,
+    "sha256": "5fb0decb1e2fbe55fe7746fe219175a3cfa6089fb3f23d946a36adc782ae95a2",
     "tales": 10,
-    "file": "region-same-de-free-v2.zip"
+    "file": "region-same-de-free-v3.zip"
    },
    "parts": []
   }
